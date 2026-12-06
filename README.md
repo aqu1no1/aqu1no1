@@ -111,14 +111,14 @@ Hi, I'm Mauricio.
 <p>A cross-platform database backup and restore utility built with Rust, featuring a CLI, Tauri desktop app, automated scheduling, compression, and local/cloud storage support.</p>
 
 <img src="https://skillicons.dev/icons?i=rust,ts,html,css,js,angular&theme=dark" height="32" />
-<p><sub>updated 3 days ago</sub></p>
+<p><sub>updated 4 days ago</sub></p>
 </td>
 <td width="50%" align="center" valign="top">
 <h4><a href="https://github.com/aqu1no1/angular-task-manager-web">angular-task-manager-web</a></h4>
 <p>Task management web application built with Angular and TypeScript, featuring task tracking, priorities, and status management.</p>
 <p><img src="https://img.shields.io/badge/rxjs-15803D?style=flat-square" alt="rxjs" /> <img src="https://img.shields.io/badge/task--manager-15803D?style=flat-square" alt="task-manager" /></p>
 <img src="https://skillicons.dev/icons?i=ts,css,html,angular,tailwind&theme=dark" height="32" />
-<p><sub>updated 3 days ago</sub></p>
+<p><sub>updated 4 days ago</sub></p>
 </td>
 </tr>
 </table>
