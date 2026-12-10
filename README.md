@@ -118,7 +118,7 @@ Hi, I'm Mauricio.
 <p>A cross-platform database backup and restore utility built with Rust, featuring a CLI, Tauri desktop app, automated scheduling, compression, and local/cloud storage support.</p>
 
 <img src="https://skillicons.dev/icons?i=rust,ts,html,css,js,angular&theme=dark" height="32" />
-<p><sub>updated 2 days ago</sub></p>
+<p><sub>updated 3 days ago</sub></p>
 </td>
 </tr>
 </table>
