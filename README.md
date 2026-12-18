@@ -114,11 +114,11 @@ Hi, I'm Mauricio.
 <p><sub>updated today</sub></p>
 </td>
 <td width="50%" align="center" valign="top">
-<h4><a href="https://github.com/aqu1no1/angular-task-manager-web">angular-task-manager-web</a></h4>
-<p>Task management web application built with Angular and TypeScript, featuring task tracking, priorities, and status management.</p>
-<p><img src="https://img.shields.io/badge/rxjs-15803D?style=flat-square" alt="rxjs" /> <img src="https://img.shields.io/badge/task--manager-15803D?style=flat-square" alt="task-manager" /></p>
-<img src="https://skillicons.dev/icons?i=ts,css,html,angular,tailwind&theme=dark" height="32" />
-<p><sub>updated 2 days ago</sub></p>
+<h4><a href="https://github.com/aqu1no1/hackerrank-challenges">hackerrank-challenges</a></h4>
+<p>Minhas soluções para desafios do HackerRank (JavaScript e SQL)</p>
+
+<img src="https://skillicons.dev/icons?i=js&theme=dark" height="32" />
+<p><sub>updated today</sub></p>
 </td>
 </tr>
 </table>
