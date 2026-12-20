@@ -111,14 +111,14 @@ Hi, I'm Mauricio.
 <p>Sistema interno para acompanhar pendências de Pull Requests e notificar responsáveis via Telegram/n8n.</p>
 
 <img src="https://skillicons.dev/icons?i=ts,docker&theme=dark" height="32" />
-<p><sub>updated today</sub></p>
+<p><sub>updated yesterday</sub></p>
 </td>
 <td width="50%" align="center" valign="top">
 <h4><a href="https://github.com/aqu1no1/hackerrank-challenges">hackerrank-challenges</a></h4>
 <p>Minhas soluções para desafios do HackerRank (JavaScript e SQL)</p>
 
 <img src="https://skillicons.dev/icons?i=js&theme=dark" height="32" />
-<p><sub>updated yesterday</sub></p>
+<p><sub>updated 2 days ago</sub></p>
 </td>
 </tr>
 </table>
