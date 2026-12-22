@@ -118,7 +118,7 @@ Hi, I'm Mauricio.
 <p>Minhas soluções para desafios do HackerRank (JavaScript e SQL)</p>
 
 <img src="https://skillicons.dev/icons?i=js&theme=dark" height="32" />
-<p><sub>updated 3 days ago</sub></p>
+<p><sub>updated 4 days ago</sub></p>
 </td>
 </tr>
 </table>
