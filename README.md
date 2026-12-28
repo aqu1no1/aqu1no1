@@ -14,7 +14,8 @@
 <a href="https://aquino-dev.com.br/#contact" target="_blank"><img src="assets/contact/gmail-neon.svg" height="46" alt="Gmail" /></a>
 <a href="https://aquino-dev.com.br" target="_blank"><img src="assets/contact/portfolio-neon.svg" height="46" alt="Portfolio" /></a>
 
-<table><tr><td>
+<table><tr><td align="center">
+<img src="assets/contact/email-title.svg" width="330" alt="Get in touch" />
 
 ```text
 contato.aqu1no1dev@gmail.com

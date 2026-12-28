@@ -7,7 +7,7 @@ Resumo do que foi decidido para o `aqu1no1/aqu1no1` (branch `readme-v5`, criada 
 | Item | Decisão |
 |---|---|
 | Tema | **Preto e azul** (v5), as cores do site: `#000000`, `#58A6FF`, `#0F2A4A` e `#DBEAFE`. A v4 era verde e a v3, azul escuro |
-| Contato | Botões **neon** próprios em `assets/contact/`. Portfolio abre o site e Gmail abre o formulário do site. O e-mail fica em um bloco de código, que tem o botão de copiar do GitHub, porque o README não roda JavaScript |
+| Contato | Botões **neon** próprios em `assets/contact/`. Portfolio abre o site e Gmail abre o formulário do site. O e-mail fica sob o título "Get in touch", com dois raios (`email-title.svg`), em um bloco de código, que tem o botão de copiar do GitHub, porque o README não roda JavaScript |
 | Hero GIF | Quatro cenas do Killua, todas em 480 × 270 px |
 | Header (`assets/banners/header.svg`) | SVG animado com estrelas, galáxias espirais, nebulosa, ondas de luz e buraco negro à direita |
 | Animação do subtítulo | **SWE → SOFTWARE ENGINEER**, e depois volta para SWE. Ciclo de 10 s, sem "Full Stack Developer" |

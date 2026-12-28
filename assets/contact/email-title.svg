@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="36" viewBox="0 0 330 36" role="img" aria-label="Get in touch">
+<defs>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#58A6FF" stop-opacity="0"/><stop offset="1" stop-color="#58A6FF"/></linearGradient>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.4"/></filter>
+</defs>
+<style>.pulse{animation:p 2.8s ease-in-out infinite}@keyframes p{0%,100%{opacity:.25}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:.6}}</style>
+<rect x="0" y="17" width="74" height="2" fill="url(#l)"/>
+<svg x="82" y="7" width="22" height="22" viewBox="0 0 24 24"><path class="pulse" d="M13 2L4 14h6l-1 8 9-12h-6z" fill="#58A6FF" filter="url(#glow)"/><path d="M13 2L4 14h6l-1 8 9-12h-6z" fill="#58A6FF"/></svg>
+<text x="165" y="23.5" text-anchor="middle" fill="#DBEAFE" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing=".4">Get in touch</text>
+<svg x="226" y="7" width="22" height="22" viewBox="0 0 24 24"><path class="pulse" d="M13 2L4 14h6l-1 8 9-12h-6z" fill="#58A6FF" filter="url(#glow)"/><path d="M13 2L4 14h6l-1 8 9-12h-6z" fill="#58A6FF"/></svg>
+<rect x="256" y="17" width="74" height="2" fill="url(#r)"/>
+</svg>
