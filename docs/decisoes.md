@@ -1,14 +1,14 @@
 # Decisões do README de perfil
 
-Resumo do que foi decidido para o `aqu1no1/aqu1no1` (branch `readme-v4`, criada a partir da `readme-v3`, que veio da `readme-v2`).
+Resumo do que foi decidido para o `aqu1no1/aqu1no1` (branch `readme-v5`, criada a partir da `readme-v4`).
 
 ## Visual
 
 | Item | Decisão |
 |---|---|
-| Tema | **Verde** (v4). Header, footer, ícone de seção, tags dos projetos, subtítulo e streak em `#4ADE80` / `#15803D`. A v3 era azul escuro |
-| Contato | Botões **neon** próprios em `assets/contact/` (LinkedIn, Gmail, Portfolio), no lugar dos badges do shields.io |
-| Hero GIF | Por enquanto só os trechos do Zoro. A versão final vai ter os 10 GIFs do Zoro da nova lista |
+| Tema | **Preto e azul** (v5), as cores do site: `#000000`, `#58A6FF`, `#0F2A4A` e `#DBEAFE`. A v4 era verde e a v3, azul escuro |
+| Contato | Botões **neon** próprios em `assets/contact/`. Portfolio abre o site e Gmail abre o formulário do site. O e-mail fica em um bloco de código, que tem o botão de copiar do GitHub, porque o README não roda JavaScript |
+| Hero GIF | Quatro cenas do Killua, todas em 480 × 270 px |
 | Header (`assets/banners/header.svg`) | SVG animado com estrelas, galáxias espirais, nebulosa, ondas de luz e buraco negro à direita |
 | Animação do subtítulo | **SWE → SOFTWARE ENGINEER**, e depois volta para SWE. Ciclo de 10 s, sem "Full Stack Developer" |
 | Footer (`assets/banners/footer.svg`) | Mesmo estilo do header, com buraco negro no centro e galáxias nas laterais |
@@ -45,11 +45,11 @@ Resumo do que foi decidido para o `aqu1no1/aqu1no1` (branch `readme-v4`, criada 
 ## GIFs (sem pipeline)
 
 - **Pasta de origem:** os GIFs ficam em `assets/gifs/`, numerados para definir a ordem.
-- **Lista:** os 17 GIFs escolhidos (Zoro, Luffy, Shanks, Hiei, Killua, Barba Negra, LeBron, Ja Morant…) estão em `assets/gifs/sources.txt`. O `scripts/fetch-gifs.sh` baixa todos do Giphy.
+- **Lista:** os GIFs escolhidos estão em `assets/gifs/sources.txt`. O `scripts/fetch-gifs.sh` baixa todos do Giphy.
 - **Script local:** o `scripts/build-gifs.sh` junta todos num único **`assets/hero.gif`**:
-  - cada GIF toca **inteiro e na velocidade original** (mesmos tempos de quadro), e o próximo só entra quando ele termina; o conjunto fica em loop infinito;
+  - cada GIF toca **inteiro e na velocidade original**, e o próximo só entra quando ele termina; o conjunto fica em loop infinito;
   - GIFs com menos de 3 s repetem o ciclo completo até passar de 3 s, para não piscarem (`MIN_SECONDS`);
-  - **qualidade máxima:** quadro de 480 × 270 px (resolução original dos GIFs), paleta de 256 cores própria para cada quadro, nada é cortado e as sobras (GIFs quadrados ou verticais) ficam transparentes.
+  - **mesmo tamanho:** todos preenchem o quadro de 480 × 270 px e as sobras são cortadas. O limite de 12 fps e a paleta única deixam o arquivo com cerca de 9 MB.
 - **Sem pipeline:** você roda o script no seu computador quando adicionar ou remover um GIF e faz o commit do `hero.gif`. O único requisito é o **ffmpeg**.
 - **Por que não ler a pasta direto:** o README não roda código, e um SVG usado como imagem não pode carregar outros arquivos. Por isso os GIFs precisam virar um arquivo só.
 - **Enquanto o `hero.gif` não existe:** o README continua com o GIF do Giphy, e a linha para trocar já está comentada logo acima dele.

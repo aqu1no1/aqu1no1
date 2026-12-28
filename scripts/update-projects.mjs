@@ -48,7 +48,7 @@ const TOPIC_ALIAS = {
 // máximo de tags (badges) por card; os tópicos que viram ícone não contam
 const MAX_TAGS = config.maxTags ?? 3;
 const MAX_ICONS = config.maxIcons ?? 8;
-const TAG_COLOR = config.tagColor ?? "15803D";
+const TAG_COLOR = config.tagColor ?? "0F2A4A";
 
 async function gh(path) {
   const res = await fetch(`https://api.github.com/${path}`, {

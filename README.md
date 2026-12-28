@@ -2,17 +2,25 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=1500&color=4ADE80&center=true&vCenter=true&width=500&lines=Software+Engineer.;Full+Stack+Developer.;TypeScript+enthusiast." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=1500&color=58A6FF&center=true&vCenter=true&width=500&lines=Software+Engineer.;Full+Stack+Developer.;TypeScript+enthusiast." />
 
 <br/>
 
-<img src="assets/hero.gif" width="480" alt="" />
+<img src="assets/hero.gif" width="480" alt="Killua Zoldyck" />
 
 <br/>
 
 <a href="https://www.linkedin.com/in/aqu1nodev/" target="_blank"><img src="assets/contact/linkedin-neon.svg" height="46" alt="LinkedIn" /></a>
-<a href="mailto:aquinomauricio101@gmail.com"><img src="assets/contact/gmail-neon.svg" height="46" alt="Gmail" /></a>
-<a href="https://YOUR-PORTFOLIO-URL" target="_blank"><img src="assets/contact/portfolio-neon.svg" height="46" alt="Portfolio" /></a>
+<a href="https://aquino-dev.com.br/#contact" target="_blank"><img src="assets/contact/gmail-neon.svg" height="46" alt="Gmail" /></a>
+<a href="https://aquino-dev.com.br" target="_blank"><img src="assets/contact/portfolio-neon.svg" height="46" alt="Portfolio" /></a>
+
+<table><tr><td>
+
+```text
+contato.aqu1no1dev@gmail.com
+```
+
+</td></tr></table>
 
 </div>
 
@@ -48,7 +56,7 @@ Hi, I'm Mauricio.
 <p><b>Technical Degree in Mechatronics</b></p>
 <p>São Bernardo do Campo, SP</p>
 <p><sub>PROJECTS</sub></p>
-<a href="https://github.com/aqu1no1/hovercraft-etec"><img src="https://img.shields.io/badge/hovercraft--etec-0D1117?style=for-the-badge&logo=github&logoColor=4ADE80" alt="hovercraft-etec" /></a>
+<a href="https://github.com/aqu1no1/hovercraft-etec"><img src="https://img.shields.io/badge/hovercraft--etec-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="hovercraft-etec" /></a>
 </td>
 </tr>
 </table>
@@ -116,7 +124,7 @@ Hi, I'm Mauricio.
 <td width="50%" align="center" valign="top">
 <h4><a href="https://github.com/aqu1no1/portfolio-dev">portfolio-dev</a></h4>
 <p>Personal portfolio of Maurício Aquino, full stack developer: experience, projects, GitHub and LeetCode stats, and a contact form, in English and Portuguese. Built with Next.js, TypeScript, Tailwind CSS and HeroUI.</p>
-<p><img src="https://img.shields.io/badge/heroui-15803D?style=flat-square" alt="heroui" /> <img src="https://img.shields.io/badge/i18n-15803D?style=flat-square" alt="i18n" /> <img src="https://img.shields.io/badge/personal--website-15803D?style=flat-square" alt="personal-website" /></p>
+<p><img src="https://img.shields.io/badge/heroui-0F2A4A?style=flat-square" alt="heroui" /> <img src="https://img.shields.io/badge/i18n-0F2A4A?style=flat-square" alt="i18n" /> <img src="https://img.shields.io/badge/personal--website-0F2A4A?style=flat-square" alt="personal-website" /></p>
 <img src="https://skillicons.dev/icons?i=ts,css,bash,docker,js,nextjs,react,tailwind&theme=dark" height="32" />
 <p><sub>updated today</sub></p>
 </td>
@@ -141,14 +149,14 @@ Hi, I'm Mauricio.
 <h4>Currency Converter</h4>
 <p>Full currency conversion platform with daily exchange rates since 2000: a NestJS REST API, a React web app and a React Native mobile app with historical rate charts.</p>
 <p><a href="https://github.com/aqu1no1/currency-converter-api"><b>🔌 API</b></a> &nbsp;·&nbsp; <a href="https://github.com/aqu1no1/currency-converter-web"><b>🌐 Web</b></a> &nbsp;·&nbsp; <a href="https://github.com/aqu1no1/currency-converter-app"><b>📱 App</b></a></p>
-<p><img src="https://img.shields.io/badge/currency--converter-15803D?style=flat-square" alt="currency-converter" /> <img src="https://img.shields.io/badge/exchange--rates-15803D?style=flat-square" alt="exchange-rates" /> <img src="https://img.shields.io/badge/cron-15803D?style=flat-square" alt="cron" /></p>
+<p><img src="https://img.shields.io/badge/currency--converter-0F2A4A?style=flat-square" alt="currency-converter" /> <img src="https://img.shields.io/badge/exchange--rates-0F2A4A?style=flat-square" alt="exchange-rates" /> <img src="https://img.shields.io/badge/cron-0F2A4A?style=flat-square" alt="cron" /></p>
 <img src="https://skillicons.dev/icons?i=ts,docker,css,html,js,nestjs,nodejs,postgres&theme=dark" height="32" />
 <p><sub>✅ finished</sub></p>
 </td>
 <td width="50%" align="center" valign="top">
 <h4><a href="https://github.com/aqu1no1/nest-url-shortener">nest-url-shortener</a></h4>
 <p>A URL shortening REST API built with NestJS, Prisma, and PostgreSQL, featuring database migrations, automated testing, and CI/CD.</p>
-<p><img src="https://img.shields.io/badge/backend-15803D?style=flat-square" alt="backend" /> <img src="https://img.shields.io/badge/nestjs--backend-15803D?style=flat-square" alt="nestjs-backend" /> <img src="https://img.shields.io/badge/prisma--orm-15803D?style=flat-square" alt="prisma-orm" /></p>
+<p><img src="https://img.shields.io/badge/backend-0F2A4A?style=flat-square" alt="backend" /> <img src="https://img.shields.io/badge/nestjs--backend-0F2A4A?style=flat-square" alt="nestjs-backend" /> <img src="https://img.shields.io/badge/prisma--orm-0F2A4A?style=flat-square" alt="prisma-orm" /></p>
 <img src="https://skillicons.dev/icons?i=ts,js,nestjs,prisma,postgres&theme=dark" height="32" />
 <p><sub>✅ finished</sub></p>
 </td>
@@ -238,7 +246,7 @@ Hi, I'm Mauricio.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=aqu1no1&background=0D1117&border=30363D&stroke=30363D&ring=15803D&fire=4ADE80&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=4ADE80&sideLabels=8B949E&dates=6E7681&locale=en" />
+<img src="https://streak-stats.demolab.com?user=aqu1no1&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&locale=en" />
 
 <img src="profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub contributions" width="100%" />
 
