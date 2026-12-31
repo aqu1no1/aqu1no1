@@ -120,14 +120,14 @@ Hi, I'm Mauricio.
 <p>A cross-platform database backup and restore utility built with Rust, featuring a CLI, Tauri desktop app, automated scheduling, compression, and local/cloud storage support.</p>
 
 <img src="https://skillicons.dev/icons?i=rust,ts,html,css,js,angular&theme=dark" height="32" />
-<p><sub>updated yesterday</sub></p>
+<p><sub>updated today</sub></p>
 </td>
 <td width="50%" align="center" valign="top">
-<h4><a href="https://github.com/aqu1no1/portfolio-dev">portfolio-dev</a></h4>
-<p>Personal portfolio of Maurício Aquino, full stack developer: experience, projects, GitHub and LeetCode stats, and a contact form, in English and Portuguese. Built with Next.js, TypeScript, Tailwind CSS and HeroUI.</p>
-<p><img src="https://img.shields.io/badge/heroui-0F2A4A?style=flat-square" alt="heroui" /> <img src="https://img.shields.io/badge/i18n-0F2A4A?style=flat-square" alt="i18n" /> <img src="https://img.shields.io/badge/personal--website-0F2A4A?style=flat-square" alt="personal-website" /></p>
-<img src="https://skillicons.dev/icons?i=ts,css,bash,docker,js,nextjs,react,tailwind&theme=dark" height="32" />
-<p><sub>updated yesterday</sub></p>
+<h4><a href="https://github.com/aqu1no1/pridwen-guardian">pridwen-guardian</a></h4>
+<p>Demonstração educacional de detecção de transações suspeitas com Machine Learning, FastAPI e React.</p>
+
+<img src="https://skillicons.dev/icons?i=bash,ts,css,docker,py,html&theme=dark" height="32" />
+<p><sub>updated today</sub></p>
 </td>
 </tr>
 </table>
