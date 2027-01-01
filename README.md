@@ -127,7 +127,7 @@ Hi, I'm Mauricio.
 <p>Demonstração educacional de detecção de transações suspeitas com Machine Learning, FastAPI e React.</p>
 
 <img src="https://skillicons.dev/icons?i=bash,ts,css,docker,py,html&theme=dark" height="32" />
-<p><sub>updated today</sub></p>
+<p><sub>updated yesterday</sub></p>
 </td>
 </tr>
 </table>
